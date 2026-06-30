@@ -1,0 +1,6 @@
+@LtnSolution.ApiServer_HostAddress = http://localhost:5280
+
+GET {{LtnSolution.ApiServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

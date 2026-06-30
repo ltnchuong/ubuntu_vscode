@@ -1,0 +1,28 @@
+@page "/login"
+
+
+<h3>Đăng nhập</h3>
+
+<EditForm Model="loginModel" OnValidSubmit="HandleLogin">
+    <InputText @bind-Value="loginModel.Username" placeholder="Tên đăng nhập" />
+    <InputText @bind-Value="loginModel.Password" type="password" placeholder="Mật khẩu" />
+    <button type="submit">Đăng nhập</button>
+</EditForm>
+
+@code {
+    private LoginRequest loginModel = new();
+
+    private async Task HandleLogin()
+    {
+        try {
+            await AuthService.Login(loginModel.Username, loginModel.Password);
+            NavigationManager.NavigateTo("/"); // Chuyển về trang chủ sau khi login thành công
+        }
+        catch (Exception ex) {
+            // Hiển thị thông báo lỗi (ví dụ dùng MudBlazor Snackbar hoặc Alert)
+            Console.WriteLine(ex.Message);
+        }
+    }
+
+    private class LoginRequest { public string Username { get; set; } = ""; public string Password { get; set; } = ""; }
+}

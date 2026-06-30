@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/1_Domain/">
+    <Project Path="1_Domain/LtnSolution.Domain/LtnSolution.Domain.csproj" />
+  </Folder>
+  <Folder Name="/2_Application/">
+    <Project Path="2_Application/LtnSolution.Application/LtnSolution.Application.csproj" />
+  </Folder>
+  <Folder Name="/3_Infrastructures/">
+    <Project Path="3_Infrastructures/LtnSolution.Infrastructure/LtnSolution.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/4_Apps/">
+    <Project Path="4_Apps/LtnSolution.ApiServer/LtnSolution.ApiServer.csproj" />
+    <Project Path="4_Apps/LtnSolution.FrontEnd/LtnSolution.FrontEnd.csproj" />
+  </Folder>
+</Solution>
